@@ -42,6 +42,7 @@ jobs:
           cp -R overrides/. public/
           mkdir -p public/external-evaluation/challenges-1448
           cp external-evaluation/challenges-1448/index.html public/external-evaluation/challenges-1448/index.html
+          cp 'external-evaluation/challenges-1448/عمليات_التقويم_الخارجي_يمين_لليسار.xlsx' 'public/external-evaluation/challenges-1448/عمليات_التقويم_الخارجي_يمين_لليسار.xlsx'
           python scripts/prepare-sharing.py public
           while IFS= read -r -d '' script; do node --check "$script"; done < <(find public -name '*.js' -print0)
           test -f public/madrasati/thursday/index.html
