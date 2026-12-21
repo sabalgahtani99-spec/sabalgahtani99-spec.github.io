@@ -46,7 +46,7 @@ jobs:
           mkdir -p public/quality-review
           cp quality-review/index.html public/quality-review/index.html
           cp 'Statistical_Report(1).pdf' 'public/Statistical_Report(1).pdf'
-          cp 'تحكيم_المدارس_النهائي.pdf' 'public/تحكيم_المدارس_النهائي.pdf'
+          cp 'تحكيم_المدارس_النهائي_مكتمل.pdf' 'public/تحكيم_المدارس_النهائي.pdf'
           cp Quality_Card.pdf public/Quality_Card.pdf
           python scripts/prepare-sharing.py public
           while IFS= read -r -d '' script; do node --check "$script"; done < <(find public -name '*.js' -print0)
