@@ -43,6 +43,11 @@ jobs:
           mkdir -p public/external-evaluation/challenges-1448
           cp external-evaluation/challenges-1448/index.html public/external-evaluation/challenges-1448/index.html
           cp 'external-evaluation/challenges-1448/عمليات_التقويم_الخارجي_يمين_لليسار.xlsx' 'public/external-evaluation/challenges-1448/عمليات_التقويم_الخارجي_يمين_لليسار.xlsx'
+          mkdir -p public/quality-review
+          cp quality-review/index.html public/quality-review/index.html
+          cp 'Statistical_Report(1).pdf' 'public/Statistical_Report(1).pdf'
+          cp 'تحكيم_المدارس_النهائي.pdf' 'public/تحكيم_المدارس_النهائي.pdf'
+          cp Quality_Card.pdf public/Quality_Card.pdf
           python scripts/prepare-sharing.py public
           while IFS= read -r -d '' script; do node --check "$script"; done < <(find public -name '*.js' -print0)
           test -f public/madrasati/thursday/index.html
