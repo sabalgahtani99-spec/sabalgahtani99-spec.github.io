@@ -130,4 +130,13 @@ document.querySelectorAll('button[data-doc]').forEach(btn=>btn.addEventListener(
  finally{btn.disabled=false}
 }));
 </script>
+
+<script>
+document.addEventListener('click',async function(e){
+ const b=e.target.closest('.portal-page-copy'); if(!b)return;
+ e.preventDefault();e.stopImmediatePropagation();
+ try{await navigator.clipboard.writeText(location.href);const old=b.textContent;b.textContent='تم نسخ الرابط';setTimeout(()=>b.textContent=old,2100)}
+ catch(err){window.prompt('انسخي رابط المشاركة كاملًا',location.href)}
+},true);
+</script>
 </body></html>
