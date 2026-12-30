@@ -90,7 +90,7 @@ footer{font-size:12px;color:#4a6876;margin-top:7px}
 <section class="panel actions"><h2>التقارير والملفات</h2>
 <div class="action"><a class="btn navy" href="https://sabalgahtani99-spec.github.io/Statistical_Report(1).pdf" target="_blank" rel="noopener noreferrer"><span>التقرير الإحصائي للدفعة الأولى</span><span class="format">PDF</span></a><a class="small first" href="https://sabalgahtani99-spec.github.io/Statistical_Report(1).pdf" download="التقرير_الإحصائي_للدفعة_الأولى.pdf">تنزيل</a></div>
 <div class="action"><button class="btn mauve" data-action="open" data-doc="report2"><span>تقرير ضبط الجودة للدفعة الثانية</span><span class="format">PDF</span></button><button class="small" data-action="download" data-doc="report2">تنزيل</button></div>
-<div class="action"><button class="btn teal" data-action="download" data-doc="workbook"><span>ملف متابعة التحكيم لجميع المدارس</span><span class="format">Excel</span></button></div>
+<div class="action"><button class="btn teal" data-action="download" data-doc="workbook"><span>ملف التحكيم المحدث للدفعة الثانية</span><span class="format">Excel</span></button></div>
 <p id="status" role="status" aria-live="polite"></p></section>
 <footer>فريق ضبط جودة الامتثال والالتزام التعليمي في المدارس</footer>
 </main>
@@ -98,7 +98,7 @@ footer{font-size:12px;color:#4a6876;margin-top:7px}
 'use strict';
 const docs={
  report2:{parts:2,prefix:'report2-20261230-0923',mime:'application/pdf',filename:'تقرير_ضبط_جودة_الامتثال_والالتزام_التعليمي_الدفعة_الثانية.pdf'},
- workbook:{parts:4,mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',filename:'متابعة_تحكيم_الامتثال_222_مدرسة.xlsx'}
+ workbook:{parts:1,prefix:'workbook2-20261230-0923',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',filename:'تحكيم_الدفعة_الثانية_المحدث.xlsx'}
 };
 const status=document.getElementById('status');
 const cache=new Map();
